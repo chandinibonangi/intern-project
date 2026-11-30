@@ -1,0 +1,32 @@
+{
+  "name": "smart-queue-backend",
+  "version": "1.0.0",
+  "description": "REST API backend for Smart Queue Management System for College using Node.js, Express, and MongoDB",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "seed": "node src/seed/seedData.js",
+    "test": "node --test tests/api.test.js"
+  },
+  "keywords": [
+    "queue-management",
+    "college",
+    "express",
+    "mongodb",
+    "rest-api"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-validator": "^7.2.1",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.5"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^10.1.4"
+  }
+}
